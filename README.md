@@ -142,6 +142,7 @@ Table of Content:
 #### Code Review
 
 - [A Survey of Code Review Benchmarks and Evaluation Practices in Pre-LLM and LLM Era](papers/arxiv.2602.13377.md)
+- [Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed Code Review](papers/arxiv.2611.31316.md) <img height="20" src="img/new.png" alt="new">
 
 #### Architecture & Design
 
@@ -152,6 +153,7 @@ Table of Content:
 
 - [An empirical study of LoRA-based fine-tuning of large language models for automated test case generation](papers/arxiv.2604.06946.md)
 - [An Iterative Test-and-Repair Framework for Competitive Code Generation](papers/arxiv.2604.05560.md)
+- [Can Coding Agents Write and Transpile Unit Tests?](papers/arxiv.2611.21797.md) <img height="20" src="img/new.png" alt="new">
 - [Context Matters: Improving the Practical Reliability of LLM-Based Unit Test Generation](papers/arxiv.2607.19682.md)
 - [DiffTestGen: Change-Directed LLM-Based Testing for Exposing Behavioral Differences](papers/arxiv.2607.16024.md)
 - [Evaluating LLM-Based Test Generation Under Software Evolution](papers/arxiv.2603.23443.md)
@@ -196,6 +198,7 @@ Table of Content:
 
 - [Coverage-Guided Multi-Agent Harness Generation for Java Library Fuzzing](papers/arxiv.2603.08616.md)
 - [Directed Neuro-Symbolic Stochastic Execution for Verification of Distributed Parallel AI Programs](papers/arxiv.2608.07947.md)
+- [Enhancing Protocol Fuzzing via LLM-Generated Semantic-Aware Mutators](papers/arxiv.2611.36867.md) <img height="20" src="img/new.png" alt="new">
 - [FLARE: Agentic Coverage-Guided Fuzzing for LLM-Based Multi-Agent Systems](papers/arxiv.2604.05289.md)
 - [Lie to Me: Finding Bugs in ZK DSL Toolchains with Adversarial Witness Injection](papers/arxiv.2608.30648.md) <img height="20" src="img/new.png" alt="new">
 - [SAFuzz: Semantic-Guided Adaptive Fuzzing for LLM-Generated Code](papers/arxiv.2602.11209.md)
@@ -259,6 +262,7 @@ Table of Content:
 #### Secure Software Generation
 
 - [Enhancing Reliability in LLM-Based Secure Code Generation](papers/arxiv.2605.24300.md)
+- [Static Analysis Guidance for Secure LLM Code Generation](papers/arxiv.2611.26312.md) <img height="20" src="img/new.png" alt="new">
 
 ### Maintenance & Evolution
 
@@ -270,6 +274,7 @@ Table of Content:
 - [Automated Repair of TEE Partitioning Issues via DSL-Guided and LLM-Assisted Patching](papers/arxiv.2605.22087.md)
 - [Bug Report Specification Refinement with Trajectory Guidance for Automated Program Repair](papers/arxiv.2607.07882.md)
 - [DebugRepair: Enhancing LLM-Based Automated Program Repair via Self-Directed Debugging](papers/arxiv.2604.19305.md)
+- [DUPLEX: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair](papers/arxiv.2611.40186.md) <img height="20" src="img/new.png" alt="new">
 - [EviACT: An Evidence-to-Action Framework for Agentic Program Repair](papers/arxiv.2605.27238.md)
 - [Formal-Method-Guided Vibe Coding: Closing the Verification Loop on AI-Generated Safety-Critical Software Through Model-Driven Engineering](papers/arxiv.2606.22413.md)
 - [From Guessing to Seeing: Enhancing LLM-Based Program Repair via Trace-Guided Multi-strategy Debate](papers/arxiv.2604.02647.md)
@@ -282,6 +287,7 @@ Table of Content:
 - [SCPatcher: Automated Smart Contract Code Repair via Retrieval-Augmented Generation and Knowledge Graph](papers/arxiv.2604.00687.md)
 - [SHERLOC: Structured Diagnostic Localization for Code Repair Agents](papers/arxiv.2606.24820.md)
 - [SYNTHFIX: Adaptive Neuro-Symbolic Vulnerability Repair](papers/synthfix.md)
+- [Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair](papers/arxiv.2611.40698.md) <img height="20" src="img/new.png" alt="new">
 - [VulKey: Automated Vulnerability Repair Guided by Domain-Specific Repair Patterns](papers/arxiv.2605.01769.md)
 - [What's in a Benchmark? The Case of SWE-Bench in Automated Program Repair](papers/arxiv.2602.04449.md)
 - [Why LLMs Fail: A Failure Analysis and Partial Success Measurement for Automated Security Patch Generation](papers/arxiv.2603.10072.md)
@@ -320,6 +326,7 @@ Table of Content:
 - [GraphAlignCoder: Aligning Program and Proof Graphs for Code Generation](papers/arxiv.2608.11394.md)
 - [InCoder-32B: Code Foundation Model for Industrial Scenarios](papers/arxiv.2603.16790.md)
 - [IndustryCode: A Benchmark for Industry Code Generation](papers/arxiv.2604.02729.md)
+- [NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature](papers/arxiv.2611.38050.md) <img height="20" src="img/new.png" alt="new">
 - [OctoLong: Mid-Training On Cross-Repository Code Contexts Enhances Long-Context Modeling](papers/arxiv.2608.05141.md)
 - [ProgramBench: Can Language Models Rebuild Programs From Scratch?](papers/arxiv.2605.03546.md)
 - [RealSWE: A Compositional Evaluation of Coding Agents under Realistic User Requests](papers/arxiv.2608.27831.md) <img height="20" src="img/new.png" alt="new">
@@ -328,6 +335,7 @@ Table of Content:
 - [SaaSBench: Exploring the Boundaries of Coding Agents in Long-Horizon Enterprise SaaS Engineering](papers/arxiv.2605.17526.md)
 - [StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns](papers/arxiv.2606.19613.md)
 - [SWE-INTERACT: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions](papers/arxiv.2606.30573.md)
+- [SWE-sweep: Can Agents Autonomously Find and Fix Bugs?](papers/arxiv.2611.35250.md) <img height="20" src="img/new.png" alt="new">
 - [Toponium effects on quantum steering and Bell nonlocality of top quarks](papers/arxiv.2606.30768.md)
 - [TRACE: Temporal Relationship-Aware Conversational Entrainment Detection in Dyadic Speech](papers/arxiv.2606.30543.md)
 - [Vul4Py: Benchmarking Automated Vulnerability Repair in Python with Paired Exploit and Functional Oracles](papers/arxiv.2608.00692.md)
